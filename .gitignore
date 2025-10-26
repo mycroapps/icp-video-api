@@ -1,0 +1,17 @@
+/log/*
+!/log/.keep
+/tmp/*
+!/tmp/.keep
+/storage/*
+!/storage/.keep
+/public/storage
+/node_modules
+/yarn-error.log
+.byebug_history
+/.bundle
+/vendor/bundle
+*.swp
+*.swo
+.env
+.DS_Store
+coverage/
